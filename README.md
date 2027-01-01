@@ -1,4 +1,4 @@
-# NHL 2003 - XBE Recomp
+# XBE Hockey 2003 - Xbox Static Recompilation
 
 An unofficial native PC port of the original Xbox version of NHL 2003 NTSC USA version, with extended graphics options and other enhancements.
 
